@@ -1,0 +1,4 @@
+interface:
+  display_name: "H5 公网发布"
+  short_description: "将本地网页发布到 Cloudflare，支持无域名发布、临时预览及后续更新"
+  default_prompt: "使用 $publish-h5-cloudflare 将这个 H5 项目发布到公网，检查页面可用性并留下后续更新通道。"
