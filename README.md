@@ -23,7 +23,7 @@
 
 可直接交给 Agent 的例子：
 
-> 请编辑 index.html 开头的 card-defaults，把 outer 和 inner 改成“小满的冬日邮局”，greet 改成“圣诞快乐”，wish 改成“愿你回家的路上有灯”。保留单文件离线运行方式，用全新的浏览器会话验证外卡和抽出的小卡正反面。
+> 请按照用户的文案修改需求,编辑 index.html 开头的 card-defaults，const defaults={outer:'bujue.chat',inner:'bujue.chat',greet:'Merry Christmas',wish:'Merry Christmas'}。保留单文件离线运行方式，用全新的浏览器会话验证外卡和抽出的小卡正反面。
 
 已有的本地编辑优先于文件默认值。验证新版默认文字时，可以用新的浏览器配置文件，或在该页面的开发者控制台执行下面两行，清除这张卡的本地文字并刷新。
 
@@ -34,4 +34,4 @@ location.reload()
 
 ## 署名与许可
 
-bujue3184 制作，OpenAI Codex 协助开发。项目采用 [MIT 许可证](LICENSE)，内嵌 Three.js 保留其[原始 MIT 许可](licenses/three-MIT.txt)。
+项目采用 [MIT 许可证](LICENSE)，内嵌 Three.js 保留其[原始 MIT 许可](licenses/three-MIT.txt)。
