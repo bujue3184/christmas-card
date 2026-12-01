@@ -32,6 +32,10 @@ localStorage.removeItem('bujue-pocket-v1')
 location.reload()
 ~~~
 
+## 公网部署
+
+skills文件夹下是GitHub和cloudflare的公网部署技能包，若用户有部署需求可下载参考。
+
 ## 署名与许可
 
 项目采用 [MIT 许可证](LICENSE)，内嵌 Three.js 保留其[原始 MIT 许可](licenses/three-MIT.txt)。
